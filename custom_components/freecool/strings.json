@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configurer Freecool",
+        "description": "Choisissez vos deux capteurs de température et vos préférences de rafraîchissement naturel.",
+        "data": {
+          "indoor_sensor": "Capteur de température intérieure",
+          "outdoor_sensor": "Capteur de température extérieure",
+          "ideal_temperature": "Température intérieure idéale",
+          "tolerance": "Tolérance avant action",
+          "morning_start": "Début de la fenêtre du matin",
+          "morning_end": "Fin de la fenêtre du matin",
+          "evening_start": "Début de la fenêtre du soir",
+          "evening_end": "Fin de la fenêtre du soir",
+          "active_months": "Mois actifs (saison chaude)",
+          "notify_persons": "Personnes à notifier",
+          "notify_targets": "Téléphones / services de notification"
+        }
+      }
+    },
+    "error": {
+      "same_sensor": "Le capteur intérieur et le capteur extérieur doivent être différents."
+    },
+    "abort": {
+      "already_configured": "Freecool est déjà configuré."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options Freecool",
+        "data": {
+          "indoor_sensor": "Capteur de température intérieure",
+          "outdoor_sensor": "Capteur de température extérieure",
+          "ideal_temperature": "Température intérieure idéale",
+          "tolerance": "Tolérance avant action",
+          "morning_start": "Début de la fenêtre du matin",
+          "morning_end": "Fin de la fenêtre du matin",
+          "evening_start": "Début de la fenêtre du soir",
+          "evening_end": "Fin de la fenêtre du soir",
+          "active_months": "Mois actifs (saison chaude)",
+          "notify_persons": "Personnes à notifier",
+          "notify_targets": "Téléphones / services de notification"
+        }
+      }
+    },
+    "error": {
+      "same_sensor": "Le capteur intérieur et le capteur extérieur doivent être différents."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "window_state": {
+        "name": "État idéal des fenêtres"
+      },
+      "routine_active": {
+        "name": "Routine active"
+      }
+    },
+    "sensor": {
+      "temperature_gap": {
+        "name": "Écart de température"
+      }
+    },
+    "switch": {
+      "auto_mode": {
+        "name": "Mode automatique"
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "freecool",
+  "name": "Freecool",
+  "codeowners": ["@jallard-fr"],
+  "config_flow": true,
+  "documentation": "https://github.com/jallard-fr/freecool",
+  "issue_tracker": "https://github.com/jallard-fr/freecool/issues",
+  "iot_class": "calculated",
+  "requirements": [],
+  "version": "0.1.0"
+}

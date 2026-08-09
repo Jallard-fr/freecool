@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Freecool",
+        "description": "Pick your two temperature sensors and your natural cooling preferences.",
+        "data": {
+          "indoor_sensor": "Indoor temperature sensor",
+          "outdoor_sensor": "Outdoor temperature sensor",
+          "ideal_temperature": "Ideal indoor temperature",
+          "tolerance": "Tolerance before acting",
+          "morning_start": "Morning window start",
+          "morning_end": "Morning window end",
+          "evening_start": "Evening window start",
+          "evening_end": "Evening window end",
+          "active_months": "Active months (warm season)",
+          "notify_persons": "People to notify",
+          "notify_targets": "Phones / notification services"
+        }
+      }
+    },
+    "error": {
+      "same_sensor": "The indoor and outdoor sensors must be different."
+    },
+    "abort": {
+      "already_configured": "Freecool is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Freecool options",
+        "data": {
+          "indoor_sensor": "Indoor temperature sensor",
+          "outdoor_sensor": "Outdoor temperature sensor",
+          "ideal_temperature": "Ideal indoor temperature",
+          "tolerance": "Tolerance before acting",
+          "morning_start": "Morning window start",
+          "morning_end": "Morning window end",
+          "evening_start": "Evening window start",
+          "evening_end": "Evening window end",
+          "active_months": "Active months (warm season)",
+          "notify_persons": "People to notify",
+          "notify_targets": "Phones / notification services"
+        }
+      }
+    },
+    "error": {
+      "same_sensor": "The indoor and outdoor sensors must be different."
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "window_state": {
+        "name": "Ideal window state"
+      },
+      "routine_active": {
+        "name": "Routine active"
+      }
+    },
+    "sensor": {
+      "temperature_gap": {
+        "name": "Temperature gap"
+      }
+    },
+    "switch": {
+      "auto_mode": {
+        "name": "Automatic mode"
+      }
+    }
+  }
+}
